@@ -1,0 +1,6 @@
+Observado: media = 3.58 h, mediana = 2.96 h, P(> 12 h) = 0.017
+                AIC  P(> 12 h)  P(< 0 h)
+modelo                                  
+Lognormal  478.2123     0.0087    0.0000
+Weibull    511.8659     0.0040    0.0000
+Normal     575.4671     0.0006    0.0856

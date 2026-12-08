@@ -1,0 +1,13 @@
+                 gl       SC       CM        F       p
+reactivo        2.0  20.8217  10.4108  10.5733  0.0004
+pH              2.0  36.5000  18.2500  18.5349  0.0000
+reactivo × pH   4.0  33.2833   8.3208   8.4507  0.0001
+error          27.0  26.5850   0.9846      NaN     NaN
+R² = 0.773
+Shapiro-Wilk residuos: p = 0.613
+Levene (mediana):      p = 0.829
+combo
+R2-pH9    89.15
+R2-pH8    86.52
+R3-pH9    86.32
+R2-pH9 difiere de 8 de las otras 8 combinaciones

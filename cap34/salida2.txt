@@ -1,0 +1,4 @@
+Antes:   186 errores en 59046 arneses = 31.5 por 10 000
+Después: 24 errores en 60305 arneses = 4.0 por 10 000
+Prueba exacta de tasas: valor p = 2.8e-33
+Razón de tasas = 0.13

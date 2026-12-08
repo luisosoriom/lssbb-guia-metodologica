@@ -1,0 +1,9 @@
+Pearson r = 0.948 (p = 1.9e-20);  Spearman rho = 0.935 (p = 1.2e-18)
+Recta: ΔE = 0.166 + 0.00558 × dureza
+R² = 0.898   s = 0.085   F = 335.2 (p = 1.9e-20)
+Pendiente: t = 18.31, IC 95 % = [0.00496, 0.00619]
+Cada 10 ppm de dureza agregan 0.056 unidades de ΔE
+En 150 ppm: ΔE estimado = 1.003
+  IC 95 % de la media: [0.970, 1.036]
+  IP 95 % de un lote:  [0.828, 1.177]
+Dureza máxima con el IP 95 % bajo ΔE = 1.0: 118 ppm

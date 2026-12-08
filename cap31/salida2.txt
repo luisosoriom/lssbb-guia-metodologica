@@ -1,0 +1,9 @@
+Flujos (USD): -270 000  132 298  189 763  189 763
+VPN al 12 % = 134 471 USD   TIR = 37.4%
+Recuperación simple = 1.73 años   ROI a 3 años = 90%
+  efecto      VPN de    36 993 a   231 949
+  costo_m2    VPN de    27 755 a   187 829
+  transf      VPN de    66 554 a   202 387
+  volumen     VPN de    74 443 a   174 489
+  inversion   VPN de    74 471 a   154 471
+  recurrente  VPN de    96 595 a   153 409

@@ -1,0 +1,8 @@
+ cadena     l1     l2  con A  alias
+A = BCE  1.495  1.614  1.554 -0.059
+AB = CE  0.798  1.009  0.903 -0.106
+AC = BE -0.027 -0.099 -0.063  0.036
+AD = EF -0.092 -0.244 -0.168  0.076
+AE = BC  0.145  0.064  0.104  0.041
+AF = DE -0.047  0.049  0.001 -0.048
+Diferencia entre fracciones (bloque): 0.224 MPa

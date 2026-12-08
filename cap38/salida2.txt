@@ -1,0 +1,7 @@
+Espuma (%) = 0.286 + 0.282 × T   R² = 0.94  p = 2.6e-36
+Cada °C adicional cuesta 0.28 puntos de merma
+ANOVA por turno: F = 4.71, p = 0.013
+  mañana  espuma 1.095 %   T media 2.80 °C
+  tarde   espuma 1.268 %   T media 3.48 °C
+  noche   espuma 1.026 %   T media 2.68 °C
+ANOVA de los residuos por turno: F = 1.27, p = 0.290

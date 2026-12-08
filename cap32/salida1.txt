@@ -1,0 +1,6 @@
+Prueba, medias:  LC = 50.208  LIC = 49.880  LSC = 50.536
+        rangos:  LC = 0.568  LIC = 0.000  LSC = 1.202
+Subgrupos fuera de control: [17]
+Fase II, medias: LC = 50.190  LIC = 49.867  LSC = 50.514
+        rangos:  LC = 0.560  LIC = 0.000  LSC = 1.185
+σ dentro = R̄ / d2 = 0.241 kg

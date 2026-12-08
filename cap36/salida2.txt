@@ -1,0 +1,13 @@
+Diseño original:
+  peor caso  ±0.130 mm -> 0.170 a 0.430
+  RSS        ±0.0781 mm   Bender (×1.5) ±0.1172
+  sigma G 0.02603  Cp 1.28
+  Monte Carlo: sigma 0.02604  fuera 116 ppm
+  contribución a la varianza: A 59.0 %  B 26.2 %  C 14.8 %
+Diseño nuevo:
+  peor caso  ±0.110 mm -> 0.190 a 0.410
+  RSS        ±0.0640 mm   Bender (×1.5) ±0.0960
+  sigma G 0.02134  Cp 1.56
+  Monte Carlo: sigma 0.02132  fuera 3 ppm
+  contribución a la varianza: A 39.0 %  B 39.0 %  C 22.0 %
+Nuevo con A desplazada +0.02 mm: media 0.320, Cpk 1.25, fuera 86 ppm

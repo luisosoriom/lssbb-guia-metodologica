@@ -1,0 +1,5 @@
+P(soldadura abierta J4) = 0.0358  (35812 ppm)
+  A·B·C (deformación)    0.0300  aporte = 83%
+  D (pasta vencida)      0.0020  aporte = 6%
+  E (esténcil tapado)    0.0040  aporte = 11%
+Con soporte central: 0.0072  (7185 ppm)

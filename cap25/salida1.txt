@@ -1,0 +1,8 @@
+(1) p̂ = 8.5%; prueba binomial exacta: p = 0.0021
+(2) antes 8.5%, después 3.9%; z = 2.62, p = 0.0088; exacta: p = 0.0114
+(3) χ² = 15.27, gl = 3, p = 0.00160; esperado mínimo = 25.0
+    Norte   con error:  18 (6.0%), residuo = -1.40
+    Centro  con error:  41 (13.7%), residuo = +3.20
+    Sur     con error:  22 (7.3%), residuo = -0.60
+    Este    con error:  19 (6.3%), residuo = -1.20
+(4) χ² = 19.92, gl = 6, p = 0.00286

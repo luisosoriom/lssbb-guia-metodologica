@@ -1,0 +1,5 @@
+Beneficio anual bruto = 23,544
+Beneficio atribuido a la capacitación = 16,481
+Costo total del programa = 10,500
+Razón beneficio-costo = 1.57
+ROI = 57%

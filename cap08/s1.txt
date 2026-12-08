@@ -1,0 +1,9 @@
+                          autonomas  brecha  instructoras
+Tendido de cama                   6       0             2
+Limpieza de baño                  5       0             1
+Reposición de amenidades          7       0             2
+Revisión final con lista          1       3             0
+Manejo de químicos                3       1             0
+Reporte a mantenimiento           0       4             0
+
+Tareas bajo el mínimo: 3 de 6; personas a formar: 8

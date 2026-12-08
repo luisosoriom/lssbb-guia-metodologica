@@ -1,0 +1,5 @@
+Respuestas registradas: 888; cumplimiento global: 93.0%
+Preguntas con menor cumplimiento:
+  82.0%  Prueba eléctrica verificada con pieza patrón
+  88.3%  Tablero hora por hora actualizado
+  91.0%  Arneses rechazados en la caja roja con llave

@@ -1,0 +1,4 @@
+Disponibilidad = 360 / 450 = 0.800
+Rendimiento = 612 x 0.5 / 360 = 0.850
+Calidad = 588 / 612 = 0.961
+OEE = 0.653

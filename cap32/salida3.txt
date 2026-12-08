@@ -1,0 +1,8 @@
+I:  LC = 24.01  LIC = 21.50  LSC = 26.51  MPa
+MR: LC = 0.94  LSC = 3.08  MPa
+σ con MR̄/d2 = 0.83   σ con la desviación estándar = 0.79
+Señales en la fase I: ninguna
+Regla 1: sin señal
+Regla 2: primera señal el día 33; días con señal: 13
+Regla 3: sin señal
+Regla 5: primera señal el día 36; días con señal: 4

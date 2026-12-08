@@ -1,0 +1,10 @@
+peso de disponibilidad 0.466
+peso de costo          0.194
+peso de tiempo         0.073
+peso de aceptación     0.073
+peso de sostener       0.194
+λ máx = 5.056; IC = 0.014; RC = 0.012 (aceptable)
+S1+S2+S3         7.40
+S2 inspección    7.19
+S3 kanban        6.80
+S1 preventivo    6.74

@@ -1,0 +1,10 @@
+     paso   fty   dpu
+Inyección 0.949 0.052
+Impresión 0.878 0.130
+ Ensamble 0.969 0.031
+  Empaque 0.990 0.010
+
+RTY = 0.799
+RTY estimado con e^(-DPU) = 0.800
+Rendimiento final reportado = 0.970
+Fábrica oculta = 0.171 (1,707 unidades reprocesadas)

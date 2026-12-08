@@ -1,0 +1,5 @@
+ū = 179 / 141.85 m² = 1.262 defectos por m²
+Carta U, cueros fuera: [22]
+c̄ = 5.97, LSC de la carta C = 13.29
+Carta C, cueros fuera: []
+Cuero 22: 3.94 m², 12 defectos, u = 3.05, LSC de la carta U = 2.96

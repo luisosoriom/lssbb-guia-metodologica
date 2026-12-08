@@ -1,0 +1,31 @@
+ A  B  C    N1    N2    N3    N4  media     s    S/N
+ 1  1  1 1.610 1.990 1.743 2.131  1.868 0.235 17.994
+ 1  1  2 1.736 1.957 1.858 2.092  1.911 0.151 22.050
+ 1  2  1 1.866 2.240 1.979 2.367  2.113 0.231 19.239
+ 1  2  2 1.977 2.203 2.108 2.332  2.155 0.150 23.145
+ 2  1  1 1.659 1.800 1.692 1.834  1.746 0.084 26.361
+ 2  1  2 1.757 1.798 1.789 1.825  1.792 0.028 36.112
+ 2  2  1 1.904 2.039 1.925 2.076  1.986 0.084 27.436
+ 2  2  2 1.992 2.037 1.999 2.063  2.023 0.033 35.662
+
+Tabla de respuesta (promedio por nivel):
+Factor   S/N n1  S/N n2   delta   media n1  media n2
+  A       20.61   31.39   10.79      2.012     1.887
+  B       25.63   26.37    0.74      1.829     2.069
+  C       22.76   29.24    6.49      1.928     1.970
+
+ANOVA de la S/N (columnas con menos de 1 % agrupadas como error):
+  A    SC  232.67   70.2 %  F  453.3
+  B    SC    1.10    0.3 %  agrupada
+  AxB  SC    0.37    0.1 %  agrupada
+  C    SC   84.11   25.4 %  F  163.9
+  AxC  SC   12.53    3.8 %  F   24.4
+  BxC  SC    0.35    0.1 %  agrupada
+  e    SC    0.24    0.1 %  agrupada
+  Error (4 gl) CM 0.513;  total SC 331.37
+
+S/N global 26.00 dB; predicción A2 C2 35.89 dB
+Intervalo para una confirmación: ±2.44 dB
+Ajuste: B codificado 0.80 -> ancho 0.980 mm
+Inicial A1 B2 C1  media 2.109  s 0.208  S/N 20.1 dB
+Confirmación      media 2.005  s 0.035  S/N 35.1 dB

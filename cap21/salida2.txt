@@ -1,0 +1,23 @@
+VIF dureza =   17.9
+VIF cond   =   18.0
+VIF temp   =    1.0
+VIF ph     =    1.0
+
+Modelo lineal en ΔE:
+            Coef.   P>|t|
+Intercept -1.8433  0.4251
+dureza     0.0081  0.0000
+temp       0.0072  0.7574
+ph         0.1716  0.0547
+
+Box-Cox: lambda = -0.06 (cerca de 0: logaritmo)
+
+Modelo final en log(ΔE):
+            Coef.   P>|t|
+Intercept -2.4149  0.0000
+dureza     0.0090  0.0000
+ph         0.1756  0.0214
+R² ajustado: lineal = 0.683;  log = 0.787
+Durbin-Watson = 1.53;  Shapiro-Wilk de los residuos: p = 0.24
+
+Con 60 ppm y pH 6.0: ΔE = 0.44;  IP 95 % de un lote = [0.27, 0.72]

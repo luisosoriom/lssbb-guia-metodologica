@@ -1,0 +1,6 @@
+(1) mediana tienda = 35.1 min, central = 25.0 min
+    media   tienda = 36.3 min, central = 32.8 min
+    Mann-Whitney: U = 464, p = 0.0034
+    t de Welch:            p = 0.5031
+(2) mediana de la mejora = 5.5 puntos; 11 de 12 mejoraron
+    Wilcoxon: W = 1.5, p = 0.0015; prueba del signo: p = 0.0063

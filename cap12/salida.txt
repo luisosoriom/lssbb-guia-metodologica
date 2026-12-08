@@ -1,0 +1,6 @@
+                           Actual  Futuro  Cambio (%)
+LT total (días)              29.0     9.0       -69.0
+PT total (min)              160.0   125.0       -21.9
+Razón de actividad (%)        1.1     2.9       151.7
+%C&A acumulado (%)           32.3    70.5       118.4
+PT total de trabajo (min)   220.0   170.0       -22.7

@@ -1,0 +1,4 @@
+Defectuosos: 104 de 10000  p = 0.0104  lotes fuera de control: 0
+ppm = 10400  (IC 95 %: 8505 a 12587)
+Z de referencia = 2.31  Ppk equivalente = Z / 3 = 0.77
+Nivel sigma (corto plazo, con desplazamiento de 1.5) = 3.81

@@ -1,0 +1,5 @@
+Forma A: n = 8, R̄ = 0.801, límites 49.930 a 50.527, ancho 0.597 kg
+   subgrupos fuera de control: []
+Forma B: n = 5, R̄ = 0.540, límites 49.948 a 50.571, ancho 0.623 kg
+   subgrupos fuera de control: [5, 13, 21]
+Boquilla de los subgrupos fuera en B: [5]

@@ -1,0 +1,8 @@
+                     demoras     %  % acumulado
+Combustible tardío        46  32.9         32.9
+Carga de equipaje         38  27.1         60.0
+Limpieza de cabina        21  15.0         75.0
+Abordaje                  15  10.7         85.7
+Catering                   9   6.4         92.1
+Documentos de vuelo        6   4.3         96.4
+Otras                      5   3.6        100.0

@@ -1,0 +1,7 @@
+Antes 68.31 %  después 70.01 %
+Diferencia 1.71 pp  IC 95 % [1.27, 2.15]  p = 3.1e-11
+Ahorro central    332 230 USD/año
+Percentil 2.5     251 501 USD/año
+Percentil 97.5    414 899 USD/año
+P(ahorro > 250 000 USD) = 0.978
+Mensaje: +1.7 puntos de rendimiento, entre 252 y 415 mil USD al año.

@@ -1,0 +1,6 @@
+Etiquetas: n sin corrección = 707;  con población de 12000: n = 668
+Encontradas 61 de 668: p = 9.1%;  IC 95 % (Wilson) = [7.2%, 11.6%]
+Potencia 80%: 253 clientes por grupo
+Potencia 90%: 338 clientes por grupo
+Fórmula aproximada (potencia 90 %): 337
+Con 100 por grupo, la potencia sería 42%

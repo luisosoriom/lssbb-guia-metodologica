@@ -1,0 +1,19 @@
+ paso              area                                actividad  PT  LT   CA
+    1    Subcontratista        Enviar cuenta de cobro y soportes  30   8 0.55
+    2 Residente de obra Revisar que los soportes estén completos  10   8 0.90
+    3 Residente de obra        Medir cantidades de obra en sitio  45  16 0.85
+    4     Interventoría                Aprobar el avance de obra  20  40 0.90
+    4           Compras            Cruzar con la orden de compra  15  16 0.80
+    5 Residente de obra             Consolidar el acta de avance  15   8 0.92
+    6      Contabilidad                        Causar la factura  15  16 0.90
+    7      Contabilidad                     Calcular retenciones  10   8 0.95
+    8          Gerencia        Autorizar el pago (firma semanal)   5  32 0.97
+    9         Tesorería                        Programar el pago  10  16 0.98
+   10         Tesorería                   Transferir y notificar   5   8 0.99
+
+PT total, ruta crítica (min)    165.0
+LT total, ruta crítica (h)      160.0
+LT total (días de 8 h)           20.0
+Razón de actividad (%)            1.7
+%C&A acumulado (%)               22.4
+PT total de trabajo (min)       180.0

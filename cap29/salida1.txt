@@ -1,0 +1,22 @@
+Relación de definición: I = ABCE = BCDF = ADEF
+Resolución: IV
+PSE = 0.075   margen de error (ME) = 0.193
+col  efecto       cadena activo
+  A   1.495      A = BCE     sí
+  B   1.277      B = ACE     sí
+ AB   0.798      AB = CE     sí
+  D   0.732      D = AEF     sí
+ AE   0.145 AE = BC = DF       
+ BF  -0.130      BF = CD       
+  F   0.122      F = ADE       
+ AD  -0.092      AD = EF       
+  C  -0.082      C = ABE       
+ BD   0.050      BD = CF       
+ AF  -0.047      AF = DE       
+ABF   0.040    ABF = ACD       
+ AC  -0.027      AC = BE       
+ABD   0.025    ABD = ACF       
+  E  -0.020      E = ABC       
+Media factorial = 12.197   media de centros = 12.975
+SC curvatura = 1.934   CM error puro = 0.0286  (3 gl)
+F = 67.7   valor p = 0.0038

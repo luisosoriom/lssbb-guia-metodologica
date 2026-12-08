@@ -1,0 +1,10 @@
+                      parte  poder  interes                        estrategia
+          Auditoría interna    4.3      2.3               Apático: monitorear
+             Transportistas    2.3      2.7               Apático: monitorear
+       Operarios de picking    3.3      8.3      Defensor: mantener informado
+     Gerente de operaciones    8.3      8.7 Jugador clave: gestionar de cerca
+Cliente minorista principal    8.3      7.7 Jugador clave: gestionar de cerca
+             Jefe de bodega    6.3      8.7 Jugador clave: gestionar de cerca
+            Gerente general    9.3      4.3      Latente: mantener satisfecho
+            Área financiera    7.3      3.3      Latente: mantener satisfecho
+                 Área de TI    5.7      3.7      Latente: mantener satisfecho

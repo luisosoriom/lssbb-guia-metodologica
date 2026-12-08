@@ -1,0 +1,9 @@
+         antes  durante  cambio
+planta                         
+control   6.79     6.26   -0.53
+piloto    6.87     2.99   -3.88
+Diferencia en diferencias = -3.35 puntos porcentuales
+Planta piloto, t de Welch = 18.96, valor p = 1.1e-19
+Efecto del piloto (interacción) = -3.35, valor p = 4.1e-15
+IC 95 % del efecto: -4.03 a -2.67 puntos porcentuales
+Velocidad: antes 183.2, durante 184.4 m/min; ¿bajó? valor p = 0.70

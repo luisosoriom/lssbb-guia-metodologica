@@ -1,0 +1,11 @@
+      paso               modo de falla  S  O  D  NPR prioridad
+   Reflujo        soldadura abierta J4  8  6  5  240      alta
+   Empaque     descarga electrostática 10  2  8  160      alta
+   Reflujo componente dañado por calor  9  2  7  126      alta
+Colocación         polaridad invertida  9  3  4  108      alta
+ Impresión         puente de soldadura  6  5  3   90     media
+ Impresión          pasta insuficiente  7  4  3   84     media
+    Prueba               falso rechazo  4  6  3   72     media
+Colocación         componente faltante  7  3  2   42     media
+
+Soldadura abierta J4: NPR 240 -> 48

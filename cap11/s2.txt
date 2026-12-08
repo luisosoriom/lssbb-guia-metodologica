@@ -1,0 +1,5 @@
+         Antes  Después
+Externa      0       17
+Interna     55       18
+
+Reducción del tiempo con la línea detenida: 67%

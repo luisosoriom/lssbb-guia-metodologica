@@ -1,0 +1,6 @@
+Antes: ocurrencia 3 000 ppm y dos inspecciones visuales
+  1 inspección(es) independientes:  1050.0 ppm al cliente
+  2 inspección(es) independientes:   367.5 ppm al cliente
+  3 inspección(es) independientes:   128.6 ppm al cliente
+Después: ocurrencia 400 ppm y prueba eléctrica: 0.04 ppm al cliente
+Reducción: 9 188 veces

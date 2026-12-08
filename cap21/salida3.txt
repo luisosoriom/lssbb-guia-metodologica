@@ -1,0 +1,18 @@
+Lotes rechazados: 55 de 200
+            Coef.  Std.Err.   P>|z|
+Intercept -6.7682    0.9999  0.0000
+dureza     0.0377    0.0061  0.0000
+noche      1.3862    0.4108  0.0007
+Pseudo R² (McFadden) = 0.278;  prueba de razón de verosimilitud: p = 5.9e-15
+Razón de momios por cada 10 ppm de dureza: 1.46
+Razón de momios del turno de noche:        4.00
+ dureza  noche  p_rechazo
+     60      0      0.011
+     60      1      0.042
+    160      0      0.323
+    160      1      0.656
+predicho    0   1
+real             
+0         131  14
+1          25  30
+Bien clasificados: 80.5 %

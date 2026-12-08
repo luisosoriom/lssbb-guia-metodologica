@@ -1,0 +1,15 @@
+                       esfuerzo  impacto   cuadrante
+S6 tercerizar                 8      1.0   descartar
+diagnóstico rápido            5      4.0  hacerlo ya
+S3 kanban                     3      3.0  hacerlo ya
+S2 inspección                 2      2.5  hacerlo ya
+S1 preventivo                 6      4.5    proyecto
+S5 telemetría                 9      3.5    proyecto
+S4 turno                      7      2.0    proyecto
+capacitar conductores         4      1.5     relleno
+rotular llantas               1      0.8     relleno
+limpiar bodega                2      0.5     relleno
+
+% de veces en primer lugar:
+S1+S2+S3         70.5
+S2 inspección    29.5

@@ -1,0 +1,7 @@
+Merma diaria: media 2.80 %, s 0.33, mín 2.06, máx 3.66
+Pérdida anual: 17 356 hl = 1 041 352 USD
+  Espuma en el llenado      593 hl   41.0 %  acum.  41.0 %
+  Rechazo por bajo nivel    319 hl   22.0 %  acum.  63.0 %
+  Arranques y cambios       261 hl   18.0 %  acum.  81.0 %
+  Latas dañadas             159 hl   11.0 %  acum.  92.0 %
+  Otras                     116 hl    8.0 %  acum. 100.0 %

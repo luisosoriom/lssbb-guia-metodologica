@@ -1,0 +1,15 @@
+--- ANTES: ndc = 2; p del operador = 0.0000
+                    %Contrib  %VarEstudio  %Tolerancia
+Gage R&R                19.7         44.4         26.1
+  Repetibilidad          6.7         25.9         15.2
+  Reproducibilidad      13.0         36.1         21.2
+Pieza a pieza           80.3         89.6         52.6
+Total                  100.0        100.0         58.7
+--- DESPUÉS: ndc = 8; p del operador = 0.2517
+                    %Contrib  %VarEstudio  %Tolerancia
+Gage R&R                 2.4         15.6          8.8
+  Repetibilidad          1.7         13.1          7.4
+  Reproducibilidad       0.7          8.4          4.8
+Pieza a pieza           97.6         98.8         55.7
+Total                  100.0        100.0         56.4
+Promedio por operador, antes (mm): {'A': 12.0014, 'B': 12.0012, 'C': 12.0073}

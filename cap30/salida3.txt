@@ -1,0 +1,8 @@
+Óptimo de deseabilidad:
+  201.0 °C y 15.6 min
+  adherencia 14.36 MPa (d1 = 0.855)
+  costo 10.95 USD por lote (d2 = 0.721)
+  D = 0.785
+Máximo de adherencia, para comparar:
+  200.8 °C y 20.4 min: 14.64 MPa, 14.35 USD, D = 0.486
+Ahorro por lote: 3.40 USD (24%)

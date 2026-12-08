@@ -1,0 +1,4 @@
+Individuales primera señal: ninguna
+CUSUM        primera señal: lote 40
+EWMA         primera señal: lote 40
+C− de los lotes 31 a 40: 0.02 0.03 0.00 0.32 0.92 1.48 1.44 1.52 1.96 2.42

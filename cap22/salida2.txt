@@ -1,0 +1,27 @@
+Correlaciones:
+          peso  pared  fondo  altura  diametro  ovalidad
+peso      1.00   0.89   0.86   -0.01      0.01      0.01
+pared     0.89   1.00   0.87    0.08      0.14      0.13
+fondo     0.86   0.87   1.00    0.06      0.08      0.09
+altura   -0.01   0.08   0.06    1.00      0.53      0.47
+diametro  0.01   0.14   0.08    0.53      1.00      0.89
+ovalidad  0.01   0.13   0.09    0.47      0.89      1.00
+
+Valores propios: [2.85 2.24 0.61 0.15 0.11 0.1 ]
+% de varianza:    [47.1 37.  10.1  2.4  1.8  1.6]
+
+Cargas de los dos primeros componentes:
+           CP1   CP2
+peso      0.53 -0.25
+pared     0.56 -0.16
+fondo     0.54 -0.19
+altura    0.16  0.46
+diametro  0.22  0.58
+ovalidad  0.22  0.57
+
+Silueta: {2: 0.28, 3: 0.309, 4: 0.266, 5: 0.255, 6: 0.243} -> k = 3
+cavidad   1   2   3   4
+grupo                  
+1         3   1  27   5
+2        24   0   3  22
+3         3  29   0   3

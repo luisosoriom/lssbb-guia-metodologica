@@ -1,0 +1,11 @@
+                   df   sum_sq        F  PR(>F)
+tela              2.0  11.6344   6.9900  0.0097
+programa          1.0  30.9422  37.1802  0.0001
+tela × programa   2.0   9.5478   5.7363  0.0179
+error            12.0   9.9867      NaN     NaN
+R² = 0.839
+programa   estándar  intensivo  ganancia del intensivo
+tela                                                  
+algodón       86.93      89.50                    2.57
+mezcla        84.43      88.87                    4.44
+poliéster     88.03      88.90                    0.87

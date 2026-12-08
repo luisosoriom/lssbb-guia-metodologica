@@ -1,0 +1,5 @@
+Antes: mediana 49 min, percentil 90 71 min
+   fuera de 60 min: 22.8%, DPMO 228 333, nivel sigma 2.24
+Después: mediana 39 min, percentil 90 53 min
+   fuera de 60 min: 3.8%, DPMO 37 500, nivel sigma 3.28
+Mann-Whitney (antes > después): valor p = 4.3e-84

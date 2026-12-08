@@ -1,0 +1,15 @@
+k  corridas  generadores                         res.  2FI libres
+4         8  D = ABC                               IV    0 de 6
+5        16  E = ABCD                               V   10 de 10
+5         8  D = AB, E = AC                       III    0 de 10
+6        32  F = ABCDE                             VI   15 de 15
+6        16  E = ABC, F = BCD                      IV    0 de 15
+6         8  D = AB, E = AC, F = BC               III    0 de 15
+7        64  G = ABCDEF                           VII   21 de 21
+7        32  F = ABCD, G = ABDE                    IV   15 de 21
+7        16  E = ABC, F = BCD, G = ACD             IV    0 de 21
+7         8  D = AB, E = AC, F = BC, G = ABC      III    0 de 21
+8        64  G = ABCD, H = ABEF                     V   28 de 28
+8        32  F = ABC, G = ABD, H = BCDE            IV   13 de 28
+8        16  E = BCD, F = ACD, G = ABC, H = ABD    IV    0 de 28
+Relación de definición del 2^(6-2): I = ABCE = ADEF = BCDF

@@ -1,0 +1,5 @@
+Binomial        P(0 defectuosos en 20)        = 0.5438
+Hipergeométrica P(0 defectuosos en 20 de 200) = 0.5269
+Poisson         P(8 o más fugas, lambda = 4) = 0.0511
+Normal          P(< 25 psi) = 0.0098  P(> 40 psi) = 0.0038
+                fuera de especificación = 1.36%

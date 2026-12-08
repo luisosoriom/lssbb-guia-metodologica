@@ -1,0 +1,4 @@
+VPN medio = 90 mil USD
+Percentiles 5, 50 y 95 = -11, 88 y 199 mil USD
+Probabilidad de VPN negativo = 7.5%
+Probabilidad de VPN mayor que 100 mil = 42.5%

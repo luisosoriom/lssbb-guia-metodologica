@@ -1,0 +1,5 @@
+inspector  %dentro  %vs_est  kappa_est  acepta_NO
+  Insp. 1     0.97     0.97       0.97          1
+  Insp. 2     0.90     0.90       0.90          1
+  Insp. 3     0.80     0.70       0.57          5
+Kappa de Fleiss entre todas las evaluaciones = 0.69

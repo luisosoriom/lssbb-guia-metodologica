@@ -1,0 +1,7 @@
+                        n     %  % acum.
+soldadura abierta J4  212  58.2     58.2
+puente de soldadura    61  16.8     75.0
+componente faltante    38  10.4     85.4
+polaridad invertida    22   6.0     91.5
+componente dañado      17   4.7     96.2
+otros                  14   3.8    100.0

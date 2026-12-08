@@ -1,0 +1,16 @@
+clase
+Tipo 1      0.8
+Tipo 2    143.5
+VA          3.0
+
+Tiempo total del trámite = 147.3 h
+Eficiencia del ciclo (PCE) = 2.0%
+
+Horas de desperdicio puro por tipo:
+desperdicio
+Sobreprocesamiento     1.5
+Movimiento             6.0
+Transporte             8.0
+Defectos              16.0
+Inventario            40.0
+Espera                72.0

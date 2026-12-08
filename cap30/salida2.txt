@@ -1,0 +1,14 @@
+Coeficientes (unidades codificadas):
+Intercept     14.6300
+x1             0.0964
+x2             0.0533
+I(x1 ** 2)    -0.5112
+I(x2 ** 2)    -0.3062
+x1:x2         -0.1150
+R2 = 0.9492   R2 ajustado = 0.9129
+SC regresión = 2.3744 (5 gl)   SC residuo = 0.1271 (7 gl)
+Falta de ajuste: SC = 0.0113 (3 gl)   error puro: SC = 0.1158 (4 gl)
+F falta de ajuste = 0.13   valor p = 0.937
+Punto estacionario codificado: x1 = 0.086, x2 = 0.071
+En unidades reales: 200.9 °C y 20.4 min;  adherencia predicha 14.64 MPa
+Valores propios: -0.5263 y -0.2912  ->  máximo

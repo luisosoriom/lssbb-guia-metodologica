@@ -1,0 +1,6 @@
+n = 150  media = 18.9 h  mediana = 16.2 h  Shapiro-Wilk p = 0.0000
+Observado fuera del límite: 2.67% (26667 ppm)
+Método                     Ppk   ppm esperadas
+Normal (no aplica)        1.01            1172
+Lognormal, percentiles    0.60           12523
+Box-Cox (λ = -0.10)       0.71           16036

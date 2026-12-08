@@ -1,0 +1,11 @@
+k = 0.6 / 0.2^2 = 15.0 USD por (L/h)^2
+Gotero de referencia  pérdida 0.1755 USD/gotero  1 404 000 USD/año
+Gotero nuevo          pérdida 0.0184 USD/gotero  147 000 USD/año
+Tolerancia de fabricación: ±0.052 L/h
+
+CTQ                              DPMO  nivel sigma
+Caudal en campo (L/h)             0.0         7.10
+Juego de la membrana (mm)         2.8         6.04
+Fuerza de retención (N)           9.1         5.79
+Obstrucción a 1 000 h           400.0         4.85
+RTY previsto 0.99959; DPMO global 103.0; nivel sigma 5.21

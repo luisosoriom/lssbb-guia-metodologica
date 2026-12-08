@@ -1,0 +1,8 @@
+cat                                 A   O   M   I  R  Q categoria  better  worse
+atributo                                                                        
+Entrega en la fecha prometida       0  19  51  10  0  0         M    0.24  -0.88
+Producto sin daños al llegar        0  18  51  11  0  0         M    0.22  -0.86
+Rastreo del pedido en tiempo real  13  41  20   6  0  0         O    0.68  -0.76
+Devolución gratuita en 30 días     24  30  15  11  0  0         O    0.68  -0.56
+Aviso con ventana de 2 horas       57  16   0   7  0  0         A    0.91  -0.20
+Empaque con marca personalizada    13   0   0  67  0  0         I    0.16   0.00

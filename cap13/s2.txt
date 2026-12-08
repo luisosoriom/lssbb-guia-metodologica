@@ -1,0 +1,7 @@
+                              importancia  relativa
+Tiempo de preparación (h)              59     0.225
+Ventana comprometida (h)               54     0.206
+Daños en tránsito (%)                  54     0.206
+Pedidos con rastreo (%)                50     0.191
+Proceso de devolución (días)           27     0.103
+Exactitud de inventario (%)            18     0.069

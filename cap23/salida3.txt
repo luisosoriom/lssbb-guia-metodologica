@@ -1,0 +1,7 @@
+n = 40, media = 510.2 g, s = 3.69 g
+IC 95 % de la media:  509.0 a 511.4 g
+IP 95 % (próximo pan): 502.7 a 517.8 g
+IT 95/99 bilateral (k = 3.213): 498.4 a 522.1 g
+Límite inferior 95/99 (k = 2.941): 499.4 g -> NO cumple 500 g
+Mínimo de 40 panes como límite: confianza 33%
+Panes necesarios para 95 %: 299

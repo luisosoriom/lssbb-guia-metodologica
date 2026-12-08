@@ -1,0 +1,8 @@
+app propia       mediana = 4, % satisfechos (4-5) = 67%
+app de terceros  mediana = 3, % satisfechos (4-5) = 43%
+teléfono         mediana = 4, % satisfechos (4-5) = 63%
+Kruskal-Wallis: H = 7.10, p = 0.0288
+Prueba de la mediana: χ² = 4.69, p = 0.0957
+  app propia vs app de terceros: p ajustado = 0.0337
+  app propia vs teléfono: p ajustado = 0.8068
+  app de terceros vs teléfono: p ajustado = 0.2634

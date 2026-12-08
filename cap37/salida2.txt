@@ -1,0 +1,7 @@
+Mesa 1: 70.36 %
+Mesa 2: 70.12 %
+Mesa 3: 70.55 %
+Mesa 4: 68.93 %
+Mesa 5: 70.16 %
+Brecha de la mesa 4 frente al resto: 1.36 puntos
+Valor de cerrar la brecha: 52 966 USD al año

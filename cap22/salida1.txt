@@ -1,0 +1,6 @@
+Familia de variación                  Varianza  % del total
+dentro de la botella (posicional)      0.00092        16.6 %
+botella a botella (cíclica)            0.00050         9.0 %
+cavidad a cavidad (posicional)         0.00414        74.5 %
+hora a hora (temporal)                 0.00000         0.0 %
+Medias por cavidad (mm): C1: 1.971  C2: 1.954  C3: 1.828  C4: 1.948

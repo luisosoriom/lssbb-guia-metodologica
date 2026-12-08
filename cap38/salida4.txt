@@ -1,0 +1,5 @@
+Antes 2.80 %  después 1.44 %  Welch p = 2.6e-44
+Carta I: LC 1.44  LIC 0.78  LSC 2.10  puntos fuera: 0
+Carta MR: MR medio 0.248  LSC 0.812
+Ahorro anual: 505 951 USD
+Recuperación de la inversión: 3.3 meses

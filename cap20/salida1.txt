@@ -1,0 +1,5 @@
+Puntos fuera de control: 0   Shapiro-Wilk p = 0.91
+Media = 50.350 g   σ dentro = 0.284   σ total = 0.322
+Corto plazo: Cp = 1.76  Cpk = 1.35  ppm =      26  Z = 4.05
+Largo plazo: Pp = 1.55  Ppk = 1.19  ppm =     180  Z = 3.57
+Cpm = 1.05   Desplazamiento real Z corto − Z largo = 0.48

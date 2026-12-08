@@ -1,0 +1,9 @@
+              antes  despues
+Clasificar     1.75     4.25
+Ordenar        1.50     4.00
+Limpiar        2.25     4.00
+Estandarizar   1.25     3.50
+Disciplina     1.00     3.00
+Cumplimiento global antes: 31%
+Cumplimiento global después: 75%
+S bajo la meta de 4.0: Estandarizar, Disciplina

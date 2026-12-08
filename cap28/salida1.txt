@@ -1,0 +1,17 @@
+Con bloques:
+            df  sum_sq        F  PR(>F)
+dosis      3.0  76.360  21.0431  0.0000
+lavadora   4.0  67.753  14.0034  0.0002
+error     12.0  14.515      NaN     NaN
+
+Sin bloques (la lavadora queda en el error):
+         df  sum_sq       F  PR(>F)
+dosis   3.0  76.360  4.9503  0.0128
+error  16.0  82.268     NaN     NaN
+
+Medias por dosis:
+dosis
+6 g/kg     79.70
+8 g/kg     82.42
+10 g/kg    84.38
+12 g/kg    84.54

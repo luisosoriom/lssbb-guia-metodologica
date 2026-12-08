@@ -1,0 +1,14 @@
+       puntos  votos  acumulado
+causa                          
+C1         26      6       0.29
+C7         24      6       0.56
+C5         16      5       0.73
+C2         13      5       0.88
+C9          4      3       0.92
+C3          3      2       0.96
+C10         3      2       0.99
+C4          1      1       1.00
+C6          0      0       1.00
+C8          0      0       1.00
+
+Causas priorizadas: C1, C7, C5 (73% de los puntos)
