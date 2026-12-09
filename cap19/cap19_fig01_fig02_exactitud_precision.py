@@ -76,8 +76,8 @@ for v, ls in [(0, "-"), (lc, "--"), (-lc, "--")]:
     a.axhline(v, color="black", ls=ls, lw=0.7)
 a.scatter(np.arange(16, 21), d[15:], s=30, facecolor="none",
           edgecolor="black", lw=0.8)
-a.text(1, lc + 0.6, "LCS", fontsize=6)
-a.text(1, -lc - 1.8, "LCI", fontsize=6)
+a.text(1, lc + 0.6, "LSC", fontsize=6)
+a.text(1, -lc - 1.8, "LIC", fontsize=6)
 a.set_ylim(-8.5, 11)
 a.set_title("(c) Estabilidad del patrón", fontsize=8)
 a.set_xlabel("día", fontsize=7)
