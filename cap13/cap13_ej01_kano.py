@@ -36,7 +36,7 @@ r = pd.DataFrame(filas, columns=["atributo", "cat"])
 conteo = (pd.crosstab(r.atributo, r.cat)
           .reindex(columns=list("AOMIRQ"), fill_value=0)
           .reindex(perfiles))
-conteo["categoria"] = conteo[list("AOMI")].idxmax(axis=1)
+conteo["tipo"] = conteo[list("AOMI")].idxmax(axis=1)
 base = conteo[list("AOMI")].sum(axis=1)
 conteo["better"] = (conteo.A + conteo.O) / base
 conteo["worse"] = -(conteo.O + conteo.M) / base
@@ -62,7 +62,7 @@ for atributo, fila in conteo.iterrows():
     x, y = -fila.worse, fila.better
     dx, dy, ha, va = ajuste.get(atributo, (6, -4, "left", "top"))
     ax.plot(x, y, "o", color="black", ms=6)
-    ax.annotate(f"{atributo}\n({nombres[fila.categoria]})", (x, y),
+    ax.annotate(f"{atributo}\n({nombres[fila.tipo]})", (x, y),
                 xytext=(dx, dy), textcoords="offset points",
                 fontsize=7.2, ha=ha, va=va)
 ax.set_xlim(0, 1)

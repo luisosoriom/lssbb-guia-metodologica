@@ -1,6 +1,7 @@
 """Capítulo 14. Minería de procesos con un registro de eventos: variantes
 del proceso, frecuencia, tiempo de ciclo y retrabajo. Caso: reclamos de
 seguros de automóviles. El registro se genera con datos simulados."""
+import textwrap
 import numpy as np
 import pandas as pd
 import matplotlib.pyplot as plt
@@ -48,7 +49,7 @@ print(variantes[["id", "casos", "porcentaje", "mediana_dias"]]
 print(f"\nCasos con retrabajo: {casos.retrabajo.mean():.0%}")
 print(f"Mediana del ciclo: {casos.dias.median():.1f} días")
 for vid, var in zip(variantes.id, variantes.index):
-    print(f"{vid}: {var}")
+    print(textwrap.fill(f"{vid}: {var}", 78, subsequent_indent="    "))
 
 # Gráfico: casos y mediana de días por variante
 fig, ax = plt.subplots(figsize=(7, 3.2))

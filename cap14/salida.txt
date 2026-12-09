@@ -8,8 +8,13 @@ V5     31        0.07          3.59
 
 Casos con retrabajo: 22%
 Mediana del ciclo: 15.6 días
-V1: Registrar → Asignar perito → Inspeccionar → Aprobar presupuesto → Reparar → Pagar
-V2: Registrar → Solicitar documentos → Recibir documentos → Asignar perito → Inspeccionar → Aprobar presupuesto → Reparar → Pagar
-V3: Registrar → Solicitar documentos → Recibir documentos → Solicitar documentos → Recibir documentos → Asignar perito → Inspeccionar → Aprobar presupuesto → Reparar → Pagar
-V4: Registrar → Asignar perito → Inspeccionar → Reinspeccionar → Aprobar presupuesto → Reparar → Pagar
+V1: Registrar → Asignar perito → Inspeccionar → Aprobar presupuesto → Reparar
+    → Pagar
+V2: Registrar → Solicitar documentos → Recibir documentos → Asignar perito →
+    Inspeccionar → Aprobar presupuesto → Reparar → Pagar
+V3: Registrar → Solicitar documentos → Recibir documentos → Solicitar
+    documentos → Recibir documentos → Asignar perito → Inspeccionar → Aprobar
+    presupuesto → Reparar → Pagar
+V4: Registrar → Asignar perito → Inspeccionar → Reinspeccionar → Aprobar
+    presupuesto → Reparar → Pagar
 V5: Registrar → Asignar perito → Inspeccionar → Rechazar
