@@ -1,5 +1,5 @@
 """Capítulo 38. Fase de controlar: merma antes y después, carta de
-individuos y rangos móviles con los límites del proceso mejorado y
+individuales y rangos móviles con los límites del proceso mejorado y
 beneficio anual. Caso: cervecería, línea 3."""
 import numpy as np
 from scipy import stats
