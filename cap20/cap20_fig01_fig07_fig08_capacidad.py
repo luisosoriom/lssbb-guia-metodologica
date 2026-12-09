@@ -13,7 +13,7 @@ y = stats.norm.pdf(x)
 ax.plot(x, y, color="black", lw=1)
 ax.fill_between(x, y, where=abs(x) <= 3, color="0.85")
 for v, t, ls in [(-4.5, "LIE", "-"), (4.5, "LSE", "-"),
-                 (-3, "LCI", "--"), (3, "LCS", "--")]:
+                 (-3, "LIC", "--"), (3, "LSC", "--")]:
     ax.vlines(v, 0, 0.47, color="black", ls=ls, lw=1 if ls == "-" else 0.8)
     ax.text(v, 0.49, t, ha="center", fontsize=7.5)
 ax.annotate("", (-4.5, 0.43), (4.5, 0.43),

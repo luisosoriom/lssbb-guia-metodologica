@@ -31,7 +31,7 @@ a.plot(range(1, lotes + 1), 100 * p, color="black", marker="o", ms=3,
        lw=0.8)
 a.axhline(100 * p_bar, color="black", lw=0.7)
 a.axhline(100 * lcs, color="black", ls="--", lw=0.7)
-a.text(lotes + 0.6, 100 * lcs, "LCS", fontsize=6.5, va="center")
+a.text(lotes + 0.6, 100 * lcs, "LSC", fontsize=6.5, va="center")
 a.set_xlim(0, lotes + 3)
 a.set_title("(a) Carta p: % defectuoso por lote", fontsize=8)
 a.set_xlabel("lote", fontsize=7)
